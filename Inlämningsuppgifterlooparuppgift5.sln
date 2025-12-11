@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inlämningsuppgifterlooparuppgift5", "Inlämningsuppgifterlooparuppgift5\Inlämningsuppgifterlooparuppgift5.csproj", "{082374C4-FDA7-47B0-B950-E25FB14B8F2C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{082374C4-FDA7-47B0-B950-E25FB14B8F2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{082374C4-FDA7-47B0-B950-E25FB14B8F2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{082374C4-FDA7-47B0-B950-E25FB14B8F2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{082374C4-FDA7-47B0-B950-E25FB14B8F2C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {39CF4328-4F8B-42EF-B43C-E5E482D04C96}
+	EndGlobalSection
+EndGlobal
